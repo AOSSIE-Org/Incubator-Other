@@ -70,7 +70,7 @@ If your project fits one of the other incubators
 [Libraries](https://github.com/AOSSIE-Org/Incubator-Libraries),
 [LLMs](https://github.com/AOSSIE-Org/Incubator-LLMs),
 [SmartContracts](https://github.com/AOSSIE-Org/Incubator-SmartContracts),
-[DecentralizedServers](https://github.com/AOSSIE-Org/Incubator-DecentralizedServers)),
+[ResilientInfrastructure](https://github.com/AOSSIE-Org/Incubator-ResilientInfrastructure)),
 submit it there.
 
 ---
